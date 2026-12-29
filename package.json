@@ -1,0 +1,25 @@
+{
+  "name": "career-compass",
+  "version": "1.0.0",
+  "description": "Career Guidance and Information Portal — aptitude tests, scholarships, course alerts, placement info, student profiles, and admin dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "reset-db": "rm -f data/db.json && node -e \"require('./src/db').getDb(); console.log('Database reseeded.');\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "career-guidance",
+    "scholarships",
+    "aptitude-tests",
+    "placements",
+    "education"
+  ],
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

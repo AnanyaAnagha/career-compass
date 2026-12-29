@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerCompass — Career Guidance, Scholarships, Aptitude Tests & Placements</title>
+  <meta name="description" content="Explore field-wise career guidance for Engineering (CS, EC, Mechanical, Civil), Medical/Doctor, Law, Commerce, Design, and Civil Services — with curated aptitude test platforms, live scholarship alerts, and placement drives." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brandLink" data-nav="home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span class="brand-name">CareerCompass</span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <button class="nav-link active" data-nav="home" id="navHome">Home</button>
+        <button class="nav-link" data-nav="careers" id="navCareers">Career Fields</button>
+        <button class="nav-link" data-nav="aptitude" id="navAptitude">Aptitude Tests</button>
+        <button class="nav-link" data-nav="scholarships" id="navScholarships">Scholarships</button>
+        <button class="nav-link" data-nav="placements" id="navPlacements">Alerts &amp; Placements</button>
+        <button class="nav-link" data-nav="counsellor" id="navCounsellor">Ask Counsellor</button>
+      </nav>
+
+      <div class="header-actions" id="headerActions">
+        <button class="btn btn-ghost btn-sm" id="btnSignIn">Sign In</button>
+        <button class="btn btn-primary btn-sm" id="btnJoin">Student Join</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appMain" class="app-main">
+    <div class="container loading-state">
+      <div class="spinner"></div>
+      <p>Loading CareerCompass portal...</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-name footer-logo">CareerCompass</div>
+        <p class="footer-copy">Independent career guidance, verified aptitude practice directories, live scholarships, and placement readiness for every stream.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore Streams</h4>
+          <button data-stream-jump="engineering-cs">Engineering (CS / IT)</button>
+          <button data-stream-jump="engineering-ec">Electronics (EC / EE)</button>
+          <button data-stream-jump="medical">Doctor / Medical</button>
+          <button data-stream-jump="law">Lawyer / Legal</button>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <button data-nav="aptitude">Aptitude Platforms</button>
+          <button data-nav="scholarships">Scholarships Portal</button>
+          <button data-nav="placements">Placements &amp; Courses</button>
+          <button data-nav="counsellor">Ask a Counsellor</button>
+        </div>
+        <div>
+          <h4>Portals</h4>
+          <button id="footerStudentLogin">Student Account</button>
+          <button id="footerAdminLogin">Admin Dashboard</button>
+          <span class="footer-note">Demo Admin: admin@careercompass.edu</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 CareerCompass. Built for students across India &amp; worldwide.</span>
+      <span>External test links open directly in official platforms.</span>
+    </div>
+  </footer>
+
+  <!-- Modal / Drawer Root -->
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modalCard">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Root -->
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
